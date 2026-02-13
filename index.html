@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rimba Sunyi - Novel Horor-Romantis</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        :root {
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Inter', sans-serif;
+        }
+        
+        body {
+            font-family: var(--font-sans);
+            background-color: #020617;
+        }
+        
+        .font-serif {
+            font-family: var(--font-serif);
+        }
+        
+        /* Vignette Overlay */
+        .vignette {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            box-shadow: inset 0 0 200px 50px rgba(0, 0, 0, 0.9);
+            pointer-events: none;
+            z-index: 10;
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #7f1d1d;
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #991b1b;
+        }
+        
+        /* Text Selection */
+        ::selection {
+            background: #991b1b;
+            color: #f1f5f9;
+        }
+        
+        /* Hover Effects */
+        .hover-rose {
+            transition: all 0.3s ease;
+        }
+        
+        .hover-rose:hover {
+            color: #f87171;
+            text-shadow: 0 0 10px rgba(248, 113, 113, 0.5);
+        }
+        
+        /* Fade In Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-out;
+        }
+        
+        /* Chapter Divider */
+        .chapter-divider {
+            position: relative;
+            text-align: center;
+            margin: 4rem 0;
+        }
+        
+        .chapter-divider::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #7f1d1d, transparent);
+        }
+        
+        .chapter-divider span {
+            position: relative;
+            padding: 0 1rem;
+            background: #020617;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-300">
+    <!-- Vignette Overlay -->
+    <div class="vignette"></div>
+    
+    <!-- Hero Section -->
+    <header class="relative min-h-screen flex items-center justify-center overflow-hidden border-x border-rose-900/20">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-rose-950/20"></div>
+        
+        <!-- Content -->
+        <div class="relative z-20 text-center px-6 fade-in">
+            <!-- Cover Image -->
+            <div class="mb-8 mx-auto w-64 h-96 rounded-lg overflow-hidden shadow-2xl border border-rose-900/30">
+                <img src="luruh-di-rimba-sunyi.png" alt="Rimba Sunyi Cover" class="w-full h-full object-cover">
+            </div>
+            
+            <!-- Title -->
+            <h1 class="font-serif text-6xl md:text-8xl font-bold mb-4 bg-gradient-to-r from-slate-300 via-rose-800 to-slate-300 bg-clip-text text-transparent">
+                Luruh Di Rimba Sunyi
+            </h1>
+            
+            <!-- Author -->
+            <p class="text-xl text-rose-800/80 mb-8">Oleh Pawang kunti</p>
+            
+            <!-- Start Reading Button -->
+            <button onclick="document.getElementById('reader').scrollIntoView({behavior: 'smooth'})" 
+                    class="px-8 py-4 bg-gradient-to-r from-rose-900 to-red-800 text-white rounded-lg font-semibold hover:from-rose-800 hover:to-red-700 transition-all duration-300 shadow-lg hover:shadow-rose-900/50">
+                Mulai Membaca
+            </button>
+        </div>
+        
+        <!-- Decorative Elements -->
+        <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-slate-950 to-transparent"></div>
+    </header>
+    
+    <!-- Reader Interface -->
+    <main id="reader" class="relative max-w-4xl mx-auto px-6 py-12 border-x border-rose-900/20">
+        <!-- Story Content -->
+        <article id="story-content" class="prose prose-lg prose-invert max-w-none leading-relaxed">
+            <!-- Chapter 1 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 1: KABUT DI JALAN SETAPAK</h2>
+                <p class="mb-4">
+                    Malam itu, kabut tebal menyelimuti jalan setapak yang berliku-liku menuju Hutan Warisan. Citra meremas lengan baju Muhyi, napasnya membeku di udara dingin yang terasa menusuk hingga ke tulang. Lampu mobil mereka telah padam sejak satu jam yang lalu, meninggalkan mereka hanya dengan cahaya redup dari senter yang dipegang Muhyi dengan tangan gemetar.
+                </p>
+                <p class="mb-4">
+                    "Apakah kau yakin ini jalan yang benar, Muhyi?" bisik Citra, suaranya hampir tenggelam oleh desir angin yang meliuk-liuk di antara pepohonan raksasa yang tampak seperti siluet raksasa tidur di kegelapan.
+                </p>
+                <p class="mb-4">
+                    Muhyi mengangguk, meski ia sendiri tidak terlalu yakin. "Kakekku selalu bilang, kabin ini ada di ujung jalan setapak ini. Ini satu-satunya cara untuk menyelamatkan hubungan kita, Citra. Jauh dari kota, dari semua gangguan."
+                </p>
+                <p class="mb-4">
+                    Mereka berjalan dalam keheningan yang hanya dipecahkan oleh suara dedaunan kering yang diinjak dan suara jantung mereka yang berdegup kencang. Hubungan mereka yang dulu penuh gairah kini terasa kering dan retak, seperti kulit pohon tua di hutan ini. Harapan untuk memulihkan percikan cinta yang dulu menyala-nyala membawa mereka ke tempat terpencil ini—kabin warisan keluarga Muhyi yang tidak pernah ia kunjungi sejak kecil.
+                </p>
+                <p class="mb-4">
+                    Tiba-tiba, Muhyi berhenti. Senter di tangannya bergetar, menyorot sebuah bangunan tua yang muncul dari kabut seperti hantu. Kabin kayu itu tampak mengintimidasi dengan dinding-dindingnya yang gelap dan jendela-jendela kosong yang menatap mereka seperti mata kosong seekor mayat.
+                </p>
+                <p class="mb-4">
+                    "Kita sampai," kata Muhyi dengan suara serak.
+                </p>
+                <p class="mb-4">
+                    Saat mereka mendekat, Citra merasakan dingin yang aneh menjalar di tulang punggungnya. Ini bukan sekadar dingin malam biasa; ini adalah dingin yang terasa penuh niat, seolah-olah hutan itu sendiri sedang menarik napas dan menghembuskan udara beku ke arah mereka.
+                </p>
+                <p class="mb-4">
+                    Muhyi membuka pintu kabin yang berderit keras. Bau lembap dan tanah membusuk menyambut mereka. Di dalam, furnitur-furnitur tua tertutup kain putih yang menguning, menyerupai mayat-mayat yang sedang berbaring dalam diam. Ruangan itu terasa seperti kapsul waktu yang telah lama dilupakan, membawa aroma kesepian yang telah mengendap selama puluhan tahun.
+                </p>
+                <p class="mb-4">
+                    "Ini... lebih menyeramkan dari yang kubayangkan," gumam Citra sambil memeluk dirinya sendiri.
+                </p>
+                <p class="mb-4">
+                    Muhyi meletakkan tas mereka di lantai dan mencoba menyalakan lampu minyak tua yang ada di atas meja. Api kecil yang menyala-nyala itu memberikan cahaya hangat yang berkedip-kedip, menciptakan bayangan-bayangan aneh yang menari-nari di dinding. Di cahaya redup itu, Citra melihat sesuatu yang membuatnya mengerutkan kening—di pojok ruangan, ada sebuah cermin oval besar dengan bingkai perak yang telah menghitam. Cermin itu tampak gelap dan dalam, seolah-olah menelan cahaya di sekitarnya.
+                </p>
+                <p class="mb-4">
+                    Malam pertama mereka di kabin itu dihabiskan dengan membersihkan debu dan mencoba membuat ruangan itu terasa sedikit lebih hidup. Namun, di setiap suara yang mereka hasilkan, selalu ada jawaban dari hutan—cekikan yang tidak jelas asalnya, atau suara ranting yang patah di luar jendela yang terlalu dekat untuk menjadi kebetulan.
+                </p>
+                <p class="mb-4">
+                    Saat mereka berbaring di ranjang tua yang berderit, keheningan di antara mereka terasa lebih berat dari sebelumnya. Gairah yang mereka harapkan akan muncul kembali di tempat yang terisolasi ini justru tenggelam oleh ketakutan yang tidak bisa mereka jelaskan. Muhyi mencoba memeluk Citra, namun sentuhannya terasa ragu-ragu, seolah-olah ia sendiri takut dengan bayangan yang terpancar dari istrinya di cahaya remang-remang.
+                </p>
+                <p class="mb-4">
+                    "Aku mencintaimu, Citra," bisik Muhyi di kegelapan.
+                </p>
+                <p class="mb-4">
+                    Citra tidak menjawab. Ia hanya menatap ke arah cermin oval di ruang tamu yang tampaknya memancarkan cahaya redup tersendiri di kegelapan. Dan untuk sesaat, ia merasa melihat sesuatu bergerak di dalamnya—sebuah bayangan wanita berambut panjang yang berdiri di balik pantulan mereka.
+                </p>
+            </div>
+            
+            <div class="chapter-divider">
+                <span class="text-rose-900/50">❦</span>
+            </div>
+            
+            <!-- Chapter 2 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 2: DESIRAN DI JENDELA</h2>
+                <p class="mb-4">
+                    Pagi berikutnya, sinar matahari yang berhasil menembus dedaunan pohon raksasa memasuki kabin melalui jendela-jendela kotor. Namun, cahaya itu tidak membawa kehangatan. Sebaliknya, ia hanya menonjolkan ketidaksempurnaan kabin itu—retakan-retakan di dinding, debu yang menari di udara, dan noda-noda misterius di langit-langit yang tampak seperti jejak tangan.
+                </p>
+                <p class="mb-4">
+                    Citra bangun dengan perasaan cemas yang tidak bisa ia lepaskan. Ia bermimpi tentang wanita di cermin semalam, wanita yang wajahnya tidak jelas namun tatapannya terasa sangat familiar dan menakutkan. Muhyi sudah bangun dan berdiri di dekat perapian, mencoba membuat api.
+                </p>
+                <p class="mb-4">
+                    "Aku tidak bisa mendapatkan api untuk menyala dengan baik," kata Muhyi tanpa menoleh. "Kayu-kayu ini terasa... basah, padahal tidak ada hujan semalam."
+                </p>
+                <p class="mb-4">
+                    Citra mendekat dan meletakkan tangannya di bahu Muhyi. "Mungkin kita seharusnya tidak berada di sini, Muhyi. Tempat ini terasa salah."
+                </p>
+                <p class="mb-4">
+                    Muhyi berbalik, dan di matanya Citra melihat perjuangan antara keinginan untuk memperbaiki hubungan mereka dan rasa takut yang sama yang ia rasakan. "Kita hanya butuh waktu, Citra. Waktu untuk mengingat mengapa kita saling mencintai."
+                </p>
+                <p class="mb-4">
+                    Hari itu mereka mencoba menjalani hari seolah-olah mereka sedang berlibur romantis. Mereka berjalan di sekitar kabin, menemukan jalan setapak kecil yang menuju ke sebuah sungai kecil yang airnya mengalir dengan tenang namun tampak hitam pekat. Di tepi sungai, Muhyi menemukan sebuah kuil kecil yang sudah runtuh, dengan patung dewi yang wajahnya telah dihancurkan waktu.
+                </p>
+                <p class="mb-4">
+                    "Kakekku pernah bercerita tentang ini," kata Muhyi sambil menyeka lumut dari altar batu. "Dia bilang ada entitas yang tinggal di hutan ini, entitas yang melindungi hutan namun juga meminta pengorbanan."
+                </p>
+                <p class="mb-4">
+                    Citra merasa ngeri mendengarnya. "Pengorbanan? Jenis pengorbanan apa?"
+                </p>
+                <p class="mb-4">
+                    Muhyi mengangkat bahu. "Aku tidak tahu. Mungkin hanya legenda orang tua untuk menakuti anak-anak agar tidak masuk ke hutan."
+                </p>
+                <p class="mb-4">
+                    Namun, saat mereka kembali ke kabin menjelang sore, mereka menemukan sesuatu yang mengubah segalanya. Pintu kabin yang mereka kunci dari luar kini terbuka lebar. Di dalam, semua furnitur yang telah mereka bersihkan kembali tertutup kain putih, persis seperti saat mereka pertama kali tiba.
+                </p>
+                <p class="mb-4">
+                    "Ini tidak mungkin," desis Citra. "Kita mengunci pintunya."
+                </p>
+                <p class="mb-4">
+                    Muhyi memeriksa sekeliling ruangan, wajahnya pucat. Tidak ada jejak paksa masuk, tidak ada jendela yang rusak. Seolah-olah kabin ini sendiri yang telah mengembalikan dirinya ke keadaan semula, menolak kehadiran mereka.
+                </p>
+                <p class="mb-4">
+                    Malam kedua mereka di kabin itu jauh lebih mengerikan. Angin di luar bertiup lebih kencang, dan suara-suara di hutan menjadi lebih jelas. Mereka mendengar sesuatu yang berjalan di sekitar kabin—langkah-langkah yang berat dan basah, seperti seseorang yang berjalan dengan sepatu berlumpur.
+                </p>
+                <p class="mb-4">
+                    Tiba-tiba, sebuah suara benturan keras terdengar dari jendela kamar tidur. Mereka berdua berteriak kaget. Muhyi mengambil parang dari tasnya dan mendekati jendela dengan hati-hati. Saat ia membuka tirai, tidak ada apa-apa di sana—hanya kegelapan dan pohon-pohon yang bergoyang tertiup angin.
+                </p>
+                <p class="mb-4">
+                    "Mungkin hanya binatang," kata Muhyi, namun suaranya tidak meyakinkan.
+                </p>
+                <p class="mb-4">
+                    Di tengah ketakutan yang melanda, sesuatu yang aneh terjadi. Adrenalin dan ketakutan yang mereka rasakan memicu gairah yang tertekan. Muhyi menarik Citra ke dalam pelukannya, dan di bawah cahaya bulan yang masuk melalui jendela, mereka bercinta dengan cara yang kasar dan putus asa. Ini bukan cinta yang lembut yang mereka dambakan, melainkan pelarian dari teror yang mengintai di luar. Setiap desahan dan gerakan terasa seperti pemberontakan terhadap kegelapan yang mencoba menelan mereka.
+                </p>
+                <p class="mb-4">
+                    Setelah mereka selesai, terdengar suara bisikan yang sangat jelas dari luar jendela, seolah-olah seseorang sedang mendengarkan mereka dengan seksama:
+                </p>
+                <p class="mb-4">
+                    "Cinta yang lahir dari ketakutan... adalah makanan yang paling lezat..."
+                </p>
+            </div>
+            
+            <div class="chapter-divider">
+                <span class="text-rose-900/50">❦</span>
+            </div>
+            
+            <!-- Chapter 3 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 3: EKHO DI PERAPIAN</h2>
+                <p class="mb-4">
+                    Malam ketiga, Muhyi berhasil membuat api di perapian yang besar di ruang tamu. Api yang berkobar-kobar memberikan sedikit rasa aman, namun juga menciptakan bayangan-bayangan yang tampak hidup di dinding-dinding kabin. Citra duduk di dekat api, menggenggam secangkir teh yang tidak pernah ia minum, matanya terus memandang ke arah cermin oval yang masih gelap dan menakutkan.
+                </p>
+                <p class="mb-4">
+                    "Kita harus pergi dari sini besok pagi, Muhyi," kata Citra dengan suara yang mantap. "Aku tidak peduli apa pun alasannya. Tempat ini akan membunuh kita."
+                </p>
+                <p class="mb-4">
+                    Muhyi menghela napas, meletakkan kayu bakar ke dalam api. "Aku setuju. Ada sesuatu yang sangat salah di sini. Aku merasa seperti sedang diawasi terus-menerus."
+                </p>
+                <p class="mb-4">
+                    Tiba-tiba, api di perapian berubah warna menjadi biru pucat, dan suara yang keluar dari derunya api bukan lagi suara kayu yang terbakar, melainkan suara wanita yang menangis tersedu-sedu. Tangisan itu terdengar sangat menyedihkan, penuh dengan kesedihan yang begitu dalam sehingga membuat Citra menangis tanpa alasan yang jelas.
+                </p>
+                <p class="mb-4">
+                    "Siapa itu?" tanya Citra sambil mengusir air matanya.
+                </p>
+                <p class="mb-4">
+                    Muhyi berdiri, memegang parangnya dengan erat. Ia berjalan ke arah perapian, dan saat ia mendekat, wajah-wajah yang menderita mulai muncul di dalam api—wajah-wajah wanita dengan mulut yang berteriak dalam diam.
+                </p>
+                <p class="mb-4">
+                    "Ini tidak mungkin," bisik Muhyi.
+                </p>
+                <p class="mb-4">
+                    Saat mereka terpaku memandang api, cermin oval di pojok ruangan tiba-tiba memancarkan cahaya redup. Mereka berdua menoleh ke arahnya, dan di dalam cermin itu, mereka melihat adegan yang tidak bisa mereka jelaskan. Mereka melihat kabin ini di masa lalu, penuh dengan orang-orang yang mengenakan pakaian kuno. Di tengah ruangan, seorang pria yang mirip dengan kakek Muhyi sedang memegang sebuah pisau ritual, sementara seorang wanita muda yang cantik menangis di atas altar.
+                </p>
+                <p class="mb-4">
+                    "Apa yang kita lihat?" teriak Citra.
+                </p>
+                <p class="mb-4">
+                    "Ini... ini adalah masa lalu kabin ini," jawab Muhyi dengan suara tercekat. "Keluargaku... mereka melakukan sesuatu di sini. Sesuatu yang gelap."
+                </p>
+                <p class="mb-4">
+                    Adegan di cermin berubah dengan cepat. Mereka melihat wanita itu ditusuk dengan pisau ritual, darahnya mengalir ke lantai kayu yang kemudian menyerap cairan merah itu dengan rakus. Mereka melihat roh wanita itu bangkit dari tubuhnya, wajahnya penuh dengan kebencian dan dendam.
+                </p>
+                <p class="mb-4">
+                    "Dia terjebak di sini," kata Citra dengan pemahaman yang mengerikan. "Rohnya terikat pada kabin ini."
+                </p>
+                <p class="mb-4">
+                    Tiba-tiba, cermin itu pecah dengan suara ledakan yang keras. Kaca-kaca berhamburan ke lantai, namun tidak ada yang melukai mereka. Di tempat cermin itu berada, kini muncul portal gelap yang berdenyut-denyut, seolah-olah jendela ke dunia lain telah terbuka.
+                </p>
+                <p class="mb-4">
+                    Dari portal itu, mulai muncul sosok-sosok bayangan hitam yang merangkak keluar, satu per satu. Mereka bergerak dengan tidak wajar, seperti laba-laba yang kaki-kakinya patah. Mereka mengelilingi ruangan, mata merah mereka menyala di kegelapan.
+                </p>
+                <p class="mb-4">
+                    Muhyi menarik Citra ke belakangnya, parangnya dipegang terbalik. "Jangan bergerak."
+                </p>
+                <p class="mb-4">
+                    Namun, bayangan-bayangan itu tidak menyerang. Sebaliknya, mereka mulai menari-nari di sekitar api, gerakan mereka aneh dan tidak wajar. Saat mereka menari, mereka mulai bernyanyi—lagu kematian yang melankolis dalam bahasa yang tidak dikenal.
+                </p>
+                <p class="mb-4">
+                    Di tengah kekacauan supernatural itu, Muhyi dan Citra saling berpandangan. Ketakutan mereka telah mencapai titik puncak, namun di dalam mata masing-masing, mereka juga melihat tekad untuk bertahan. Mereka tahu bahwa mereka harus melawan entitas-entitas ini jika mereka ingin keluar hidup-hidup dari hutan ini.
+                </p>
+                <p class="mb-4">
+                    Dengan seruan yang dipenuhi dengan amarah dan ketakutan, Muhyi melompat ke depan dan memotong salah satu bayangan itu dengan parangnya. Bayangan itu menjerit dengan suara yang menusuk telinga sebelum menghilang menjadi asap.
+                </p>
+                <p class="mb-4">
+                    Pertarungan dimulai. Mereka berjuang melawan bayangan-bayangan itu dengan segala yang mereka miliki—Muhyi dengan parangnya, Citra dengan log kayu dari perapian. Namun, bayangan-bayangan itu terus bermunculan dari portal gelap, tidak ada habisnya.
+                </p>
+                <p class="mb-4">
+                    Saat mereka hampir kewalahan, portal itu tiba-tiba menyusut dengan cepat, menarik kembali semua bayangan ke dalamnya. Portal itu tertutup dengan suara ledakan yang keras, meninggalkan keheningan yang memekakkan telinga.
+                </p>
+                <p class="mb-4">
+                    Muhyi dan Citra jatuh ke lantai, kelelahan dan terluka. Mereka menatap ke arah tempat portal itu berada, dan di sana, mereka melihat sesuatu yang tertinggal—sebuah kalung perak dengan liontin batu hitam yang tampaknya menyerap cahaya di sekitarnya.
+                </p>
+                <p class="mb-4">
+                    "Apa ini?" tanya Citra.
+                </p>
+                <p class="mb-4">
+                    Muhyi mengambil kalung itu, dan saat ia menyentuhnya, ia merasakan dorongan energi yang dingin dan jahat masuk ke dalam tubuhnya. "Ini... ini adalah sumber kekuatan mereka."
+                </p>
+                <p class="mb-4">
+                    Mereka tidak tahu apa yang harus dilakukan dengan kalung itu, namun mereka tahu bahwa mereka tidak bisa membiarkannya jatuh ke tangan yang salah. Muhyi memasukkan kalung itu ke dalam sakunya, dan mereka berdua duduk di dekat perapian yang kembali menyala dengan api normal, mencoba memahami apa yang baru saja mereka alami.
+                </p>
+            </div>
+            
+            <div class="chapter-divider">
+                <span class="text-rose-900/50">❦</span>
+            </div>
+            
+            <!-- Chapter 4 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 4: RAHASIA DI BALIK DINDING</h2>
+                <p class="mb-4">
+                    Setelah pertarungan mengerikan dengan bayangan-bayangan dari portal, Muhyi dan Citra menyadari bahwa mereka tidak bisa lagi mengabaikan misteri yang menyelimuti kabin ini. Kalung perak dengan liontin batu hitam yang Muhyi temukan terasa berat di sakunya, seolah-olah membawa beban sejarah yang kelam.
+                </p>
+                <p class="mb-4">
+                    "Kita harus mencari tahu apa yang sebenarnya terjadi di sini," kata Muhyi dengan tekad yang baru. "Keluargaku menyembunyikan sesuatu, dan kita harus menemukannya jika kita ingin bertahan."
+                </p>
+                <p class="mb-4">
+                    Mereka mulai menyelidiki setiap inci kabin, mengetuk dinding-dinding untuk mencari ruang tersembunyi. Di ruang bawah tanah yang lembab dan berbau tanah, mereka menemukan sebuah kotak kayu tua yang tersembunyi di balik tumpukan barang-barang usang. Kotak itu tidak terkunci, dan di dalamnya, mereka menemukan buku harian kakek Muhyi dan beberapa dokumen tua yang sudah menguning.
+                </p>
+                <p class="mb-4">
+                    Saat Muhyi membuka buku harian itu, tulisan tangan yang gores dan tergesa-gesa terlihat di halaman-halaman yang rapuh. Banyak halaman yang robek atau ditutupi dengan noda-noda gelap yang terlihat seperti darah kering.
+                </p>
+                <p class="mb-4">
+                    "13 Oktober 1965. Perjanjian telah dibuat. Hutan Warisan akan terus subur dan melindungi desa kita, asalkan kita memberikan apa yang diminta. Dia meminta pengorbanan darah, pengorbanan cinta. Aku telah memilih Larasati, wanita yang kucintai, sebagai tumbal. Aku membencinya karena aku terlalu mencintainya. Ini adalah satu-satunya cara."
+                </p>
+                <p class="mb-4">
+                    Citra membaca catatan itu dengan ngeri. "Kakekmu... dia mengorbankan wanita yang dicintainya?"
+                </p>
+                <p class="mb-4">
+                    Muhyi melanjutkan membaca, wajahnya semakin pucat. "Dia mengikat roh Larasati pada hutan ini, menjadikannya penjaga abadi yang akan memastikan perjanjian itu terpenuhi. Namun, ada juga peringatan: 'Jika garis keturunanku mengabaikan perjanjian ini, hutan akan memakan mereka satu per satu, dimulai dari mereka yang paling mencintai.'"
+                </p>
+                <p class="mb-4">
+                    Di antara dokumen-dokumen itu, mereka menemukan sebuah peta tua yang menunjukkan lokasi-lokasi penting di hutan. Salah satu lokasi ditandai dengan simbol aneh yang terlihat seperti mata yang menangis. Di bawahnya ada tulisan: "Di sinilah dia menunggu, di sinilah dia menangis."
+                </p>
+                <p class="mb-4">
+                    "Kita harus pergi ke sana," kata Citra, meskipu setiap sel dalam tubuhnya menolak ide itu. "Kita harus menghadapinya."
+                </p>
+                <p class="mb-4">
+                    Dengan membawa peta dan senter, mereka keluar ke hutan yang sekarang terasa lebih hidup dan lebih berbahaya dari sebelumnya. Setiap suara dedaunan terasa seperti langkah kaki yang mengikuti mereka, dan setiap bayangan pohon tampak seperti sosok yang sedang mengintai.
+                </p>
+                <p class="mb-4">
+                    Setelah berjalan selama satu jam, mereka sampai di lokasi yang ditandai di peta—sebuah pohon beringin raksasa yang akarnya menjulur ke tanah seperti tangan-tangan mayat. Di bawah pohon itu, ada sebuah kuburan kecil dengan nisan yang tidak bertuliskan nama, hanya ada simbol yang sama seperti di peta.
+                </p>
+                <p class="mb-4">
+                    Saat Muhyi membersihkan lumut dari nisan, mereka menemukan sebuah inskripsi yang hampir tidak terbaca:
+                </p>
+                <p class="mb-4">
+                    "Darah yang memanggil, darah yang akan memulangkan. Jangan biarkan cermin melihat wajah yang belum diakui."
+                </p>
+                <p class="mb-4">
+                    Saat Muhyi membaca kalimat itu, Citra yang menunggu di luar berteriak. Muhyi segera berlari keluar dan menemukan Citra sedang menunjuk ke arah akar pohon beringin besar. Di sana, terkubur setengah bagian, terdapat sebuah kerangka hewan yang bentuknya aneh—terlalu besar untuk seekor anjing, namun terlalu kecil untuk seekor sapi, dengan posisi tulang yang seolah-olah sedang memohon ampun sebelum ajal menjemput.
+                </p>
+                <p class="mb-4">
+                    "Tempat ini... tempat ini adalah tempat ritual, Muhyi," bisik Citra dengan wajah pucat pasi. "Keluargamu tidak hanya menjaga hutan ini. Mereka melakukan sesuatu di sini."
+                </p>
+                <p class="mb-4">
+                    Muhyi terdiam, tangannya tanpa sadar menggenggam kalung perak di dalam sakunya. Ia merasakan tarikan yang kuat dari arah kabin, seolah-olah bangunan kayu itu sedang memanggil mereka kembali untuk menyelesaikan apa yang telah dimulai semalam.
+                </p>
+            </div>
+            
+            <div class="chapter-divider">
+                <span class="text-rose-900/50">❦</span>
+            </div>
+            
+            <!-- Chapter 5 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 5: CERMIN RETAK MASA LALU</h2>
+                <p class="mb-4">
+                    Kembali ke kabin, suasana terasa semakin berat. Citra merasa setiap sudut ruangan kini memiliki nyawa. Ia tidak berani menoleh ke arah cermin oval besar di atas lemari. Namun, seolah-olah memiliki daya magnet, cermin itu seakan selalu berada dalam jangkauan pandangannya.
+                </p>
+                <p class="mb-4">
+                    Sore itu, saat Muhyi sedang membelah kayu di luar, Citra mencoba membersihkan diri di wastafel kecil di lantai atas. Saat ia membasuh wajahnya dengan air dingin, ia mendengar suara bisikan yang sangat jelas di telinganya.
+                </p>
+                <p class="mb-4">
+                    "Citra... lihatlah dirimu..."
+                </p>
+                <p class="mb-4">
+                    Citra mendongak ke arah cermin. Wajahnya di dalam pantulan tampak berbeda. Matanya terlihat lebih gelap, dan kulitnya tampak seperti keramik retak. Namun yang lebih mengerikan adalah pantulan di belakangnya. Ia melihat sosok wanita yang ia lihat semalam di jendela kini berdiri tepat di belakang bahunya. Wanita itu mengenakan kebaya putih yang sudah luntur dan kotor, dengan rambut panjang yang menutupi wajahnya.
+                </p>
+                <p class="mb-4">
+                    Citra memutar tubuhnya dengan cepat, namun ruangan itu kosong. Hanya ada dia dan suara detak jantungnya sendiri. Saat ia kembali menatap cermin, sosok itu masih ada di sana, di dalam pantulan, perlahan-lahan mengangkat tangannya yang kurus untuk menyentuh leher pantulan Citra.
+                </p>
+                <p class="mb-4">
+                    "MUHYI!" Citra menjerit histeris.
+                </p>
+                <p class="mb-4">
+                    Muhyi berlari naik, parang masih di tangannya. Ia menemukan Citra tersungkur di lantai, menunjuk-nunjuk ke arah cermin. Muhyi melihat ke arah cermin, namun ia hanya melihat pantulan dirinya dan Citra yang ketakutan.
+                </p>
+                <p class="mb-4">
+                    "Tidak ada apa-apa di sana, Citra! Tenanglah!" Muhyi memeluknya, berusaha menenangkan.
+                </p>
+                <p class="mb-4">
+                    "Dia ada di sana, Muhyi! Dia menyentuhku!" Citra menangis sesenggukan di dada Muhyi.
+                </p>
+                <p class="mb-4">
+                    Ketegangan psikologis mulai merusak kewarasan mereka. Citra mulai meragukan indranya, sementara Muhyi mulai merasa terbebani oleh rasa bersalah karena telah membawa Citra ke tempat terkutuk ini. Mereka mulai saling menyalahkan dalam argumen-argumen pendek yang tajam.
+                </p>
+                <p class="mb-4">
+                    "Kau tahu sesuatu tentang tempat ini, kan? Kau sengaja membawaku ke sini!" tuduh Citra dengan mata merah.
+                </p>
+                <p class="mb-4">
+                    "Aku ingin memperbaiki kita, Citra! Mana mungkin aku mencelakaimu?" balas Muhyi dengan nada tinggi.
+                </p>
+                <p class="mb-4">
+                    Namun, di tengah kemarahan itu, gairah gelap itu kembali muncul. Itu adalah satu-satunya pelarian mereka dari kegilaan. Mereka saling menyerang bukan lagi dengan kata-kata, tapi dengan sentuhan yang kasar dan menuntut. Muhyi mendorong Citra ke dinding kayu kabin, menciumnya dengan penuh amarah yang bercampur dengan kebutuhan fisik yang mendalam.
+                </p>
+                <p class="mb-4">
+                    Sentuhan mereka kali ini tidak memiliki kelembutan. Itu adalah bentuk komunikasi dari dua jiwa yang sedang hancur. Di bawah cahaya lampu minyak yang berkedip-kedip, mereka kembali bersatu di atas lantai kayu yang dingin. Setiap gesekan kulit terasa menyakitkan namun membebaskan. Mereka bercinta seperti dua orang yang sedang bertarung untuk memperebutkan nyawa, seolah-olah gairah adalah satu-satunya hal yang bisa membuktikan bahwa mereka masih berdaulat atas tubuh mereka sendiri, bukan milik entitas yang mengintai di balik cermin.
+                </p>
+                <p class="mb-4">
+                    Setelah badai nafsu itu reda, Citra menatap ke arah cermin dari lantai. Sebuah retakan kecil muncul di permukaan kaca cermin itu, tepat di titik di mana kepala sosok wanita itu berada dalam halusinasinya tadi.
+                </p>
+            </div>
+            
+            <div class="chapter-divider">
+                <span class="text-rose-900/50">❦</span>
+            </div>
+            
+            <!-- Chapter 6 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 6: PERJAMUAN BAYANGAN</h2>
+                <p class="mb-4">
+                    Malam ketiga terasa seperti malam penghakiman. Muhyi mencoba menyiapkan makan malam yang lebih layak dengan persediaan yang ada, berharap bisa mencairkan suasana yang semakin mencekam setelah kejadian di cermin. Ia menyalakan lilin-lilin di atas meja makan kayu yang besar, menciptakan suasana yang seharusnya romantis, namun justru terasa seperti perjamuan bagi arwah.
+                </p>
+                <p class="mb-4">
+                    "Makanlah, Citra. Kau butuh tenaga," ujar Muhyi lembut, menyodorkan piring berisi nasi dan daging olahan.
+                </p>
+                <p class="mb-4">
+                    Citra duduk di hadapannya, namun ia tidak menyentuh makanannya. Matanya tertuju pada kursi kosong di ujung meja. Ia merasa seolah-olah ada seseorang yang duduk di sana, memperhatikan mereka makan dengan lapar.
+                </p>
+                <p class="mb-4">
+                    "Muhyi, apakah kau merasa... kursinya terasa berat?" tanya Citra pelan.
+                </p>
+                <p class="mb-4">
+                    Muhyi mencoba tertawa kecil, meski terdengar hambar. "Hanya perasaanmu saja. Ayolah, kita harus makan."
+                </p>
+                <p class="mb-4">
+                    Saat Muhyi menyuapkan makanan ke mulutnya, tiba-tiba lilin di tengah meja padam serentak, meskipun tidak ada angin. Ruangan seketika menjadi gelap gulita, hanya menyisakan bara api di perapian yang hampir mati.
+                </p>
+                <p class="mb-4">
+                    Di tengah kegelapan itu, terdengar suara denting sendok yang beradu dengan piring dari arah kursi kosong di ujung meja. Ting... ting... ting...
+                </p>
+                <p class="mb-4">
+                    "Muhyi, nyalakan lampunya!" teriak Citra.
+                </p>
+                <p class="mb-4">
+                    Muhyi meraba-raba mencari korek api, namun tangannya justru menyentuh sesuatu yang dingin dan basah di atas meja—sesuatu yang terasa seperti tangan manusia yang sudah membusuk. Ia menarik tangannya dengan jijik, dan saat ia berhasil menyalakan korek api, pemandangan di depan mereka membuat napas mereka terhenti.
+                </p>
+                <p class="mb-4">
+                    Piring-piring di atas meja kini berisi tanah hitam dan ulat-ulat kecil yang menggeliat. Dan di kursi kosong itu, tampak sekilas bayangan wanita berkebaya putih tadi, sedang menatap mereka dengan mulut yang terbuka lebar, mengeluarkan cairan hitam yang berbau anyir. Bayangan itu menghilang dalam sekejap saat api lilin kembali menyala, meninggalkan bau busuk yang memenuhi ruangan.
+                </p>
+                <p class="mb-4">
+                    Citra mual dan berlari menuju kamar mandi, namun Muhyi menahannya. "Jangan pergi sendirian!"
+                </p>
+                <p class="mb-4">
+                    Mereka berlari menuju kamar di lantai atas, mengunci pintu dan mendorong lemari berat untuk menghalangi pintu. Teror ini bukan lagi sekadar suara atau bayangan di jendela; ia sudah masuk ke dalam kabin, ikut serta dalam kehidupan mereka.
+                </p>
+                <p class="mb-4">
+                    Di dalam kamar yang tertutup rapat, suasana menjadi sangat menyesakkan. Oksigen seolah-olah diserap habis oleh ketakutan mereka. Muhyi menarik Citra ke atas ranjang, menyelimuti mereka berdua. Mereka saling berpegangan tangan, gemetar hebat setiap kali mendengar suara cakaran di balik pintu kamar.
+                </p>
+                <p class="mb-4">
+                    "Aku tidak akan membiarkan dia mengambilmu," bisik Muhyi di telinga Citra, meski ia sendiri tidak tahu bagaimana cara melawannya.
+                </p>
+                <p class="mb-4">
+                    Dalam kegelapan total itu, mereka kembali mencari satu sama lain. Kali ini, bukan karena nafsu yang meluap, melainkan karena kebutuhan untuk merasa hangat di tengah dingin yang mematikan. Mereka bergerak di bawah selimut dengan sangat pelan, seolah-olah gerakan yang terlalu kasar akan mengundang entitas di balik pintu untuk masuk. Sentuhan Muhyi di tubuh Citra terasa seperti doa—sebuah upaya untuk menjaga Citra tetap berada di dunia nyata. Di tengah ketakutan yang mencekam, penyatuan tubuh mereka menjadi ritual suci untuk mempertahankan sisa-sisa kewarasan dan cinta yang masih mereka miliki.
+                </p>
+                <p class="mb-4">
+                    Namun, di tengah keheningan setelah gairah itu, dari balik lemari yang menghalangi pintu, terdengar bisikan serak yang membuat bulu kuduk mereka berdiri tegak:
+                </p>
+                <p class="mb-4">
+                    "Terima kasih... atas jamuannya..."
+                </p>
+            </div>
+            
+            <div class="chapter-divider">
+                <span class="text-rose-900/50">❦</span>
+            </div>
+            
+            <!-- Chapter 7 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 7: SENTUHAN DINGIN DI TENGKUK</h2>
+                <p class="mb-4">
+                    Fajar yang muncul setelah malam perjamuan itu tidak membawa kehangatan yang dijanjikan matahari. Langit di atas hutan Warisan tertutup oleh awan kelabu yang rendah dan berat, seolah-olah atmosfer itu sendiri ingin menekan kabin hingga rata dengan tanah. Citra terbangun dengan rasa mual yang hebat, bukan karena makanan—sebab ia tak sanggup menelan apa pun semalam—melainkan karena aura pembusukan yang masih tertinggal di indra penciumannya.
+                </p>
+                <p class="mb-4">
+                    Saat ia duduk di tepi ranjang yang berderit, ia merasakan sensasi perih yang aneh di tengkuknya. Ia meraba kulitnya dengan jemari yang gemetar dan tersentak saat melihat pantulannya di pecahan cermin yang tersisa. Ada bekas kemerahan yang mengerikan—berbentuk jemari panjang dan kurus yang melingkar sempurna di lehernya, seolah-olah semalam seseorang telah mencekiknya dengan sangat perlahan saat ia terkapar dalam mimpi buruk.
+                </p>
+                <p class="mb-4">
+                    "Muhyi, lihat ini..." suara Citra parau, nyaris hilang.
+                </p>
+                <p class="mb-4">
+                    Muhyi, yang sedang berusaha menyalakan lampu minyak dengan tangan yang tak kalah gemetar, mendekat. Saat melihat bekas luka di leher Citra, wajahnya mengeras, rahangnya terkatup rapat hingga urat-urat di lehernya menonjol. "Ini sudah keterlaluan. Kita pergi sekarang. Masa bodoh dengan barang-barang yang tertinggal. Kita harus keluar dari hutan ini sebelum gelap lagi."
+                </p>
+                <p class="mb-4">
+                    Namun, rencana mereka tidak berjalan mulus. Saat mereka membuka pintu depan kabin, pemandangan di luar telah berubah secara mustahil. Hutan yang kemarin masih memiliki jalan setapak yang jelas, kini tampak seperti tembok hijau yang solid dan tak tertembus. Pohon-pohon raksasa seolah berpindah posisi dalam semalam, menutup akses jalan keluar yang mereka gunakan saat datang.
+                </p>
+                <p class="mb-4">
+                    "Tidak mungkin... jalannya ada di sebelah sana kemarin, aku yakin itu!" gumam Muhyi dengan panik yang mulai meluap.
+                </p>
+                <p class="mb-4">
+                    Mereka mencoba berjalan menembus semak-semak, namun setiap beberapa meter, mereka merasa seolah sedang berputar di tempat yang sama. Ketakutan fisik mulai berganti menjadi paranoia yang mencekik. Citra merasa ada tangan-tangan tak kasat mata yang terus mengelus tengkuknya, memberikan sensasi dingin yang membuat bulu kuduknya meremang abadi.
+                </p>
+                <p class="mb-4">
+                    Di tengah keputusasaan itu, Muhyi menarik Citra ke dalam pelukannya di bawah naungan sebuah pohon tua yang akarnya menjuntai seperti rambut mayat. Di tengah ancaman yang semakin nyata, insting mereka untuk bertahan hidup memicu ledakan emosi yang mentah. Muhyi mencium Citra dengan intensitas yang hampir menyakitkan, seolah-olah melalui ciuman itu ia bisa memindahkan seluruh keberaniannya pada wanita itu.
+                </p>
+                <p class="mb-4">
+                    Di balik rimbunnya hutan yang mengawasi, mereka kembali mencari perlindungan dalam keintiman yang tergesa. Sentuhan Muhyi di leher Citra, tepat di atas bekas luka merah itu, berusaha menghapus jejak hantu dengan panas tubuhnya yang membara. Di tengah hutan yang menyesakkan, mereka saling memiliki dengan cara yang paling primitif—sebuah pemberontakan gairah terhadap rasa dingin yang berusaha membekukan jiwa mereka.
+                </p>
+            </div>
+            
+            <div class="chapter-divider">
+                <span class="text-rose-900/50">❦</span>
+            </div>
+            
+            <!-- Chapter 8 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 8: LABIRIN WARISAN</h2>
+                <p class="mb-4">
+                    Siang hari di hutan Warisan terasa seperti senja yang abadi. Cahaya matahari tak pernah benar-benar menyentuh tanah, tertahan oleh kanopi daun yang terlalu rapat. Mereka sudah berjalan selama berjam-jam, kaki mereka tergores duri dan lumpur, namun kabin kayu hitam itu selalu muncul kembali di hadapan mereka, tak peduli ke arah mana mereka melangkah. Hutan ini telah berubah menjadi labirin hidup yang enggan melepaskan mangsanya.
+                </p>
+                <p class="mb-4">
+                    "Ini bukan sekadar hutan, Muhyi. Ini adalah penjara yang bernapas!" Citra berteriak frustrasi, air matanya jatuh membasahi pipinya yang kotor.
+                </p>
+                <p class="mb-4">
+                    Muhyi jatuh terduduk di atas akar besar, napasnya tersengal-sengal. Ia mengeluarkan kalung perak dengan liontin batu hitam pekat yang ia temukan di kuil terbengkalai itu. Batu itu kini tidak lagi diam; ia berdenyut dengan cahaya merah redup yang seirama dengan detak jantung Muhyi yang tidak beraturan.
+                </p>
+                <p class="mb-4">
+                    "Kakekku... dia tidak hanya menjaga hutan ini, Citra," Muhyi mengakui dengan suara yang pecah. "Dia melakukan perjanjian darah. Dia mengikatkan sesuatu yang sangat gelap pada garis darah kami agar hutan ini tetap subur dan tidak meluas menghancurkan peradaban. Dan sekarang, ikatan itu menagih hutang karena sudah terlalu lama diabaikan. Hutan ini lapar."
+                </p>
+                <p class="mb-4">
+                    Tiba-tiba, suara tawa melengking terdengar dari segala arah, memantul di antara batang-batang pohon yang legam. Bukan tawa yang menyenangkan, melainkan tawa kering yang penuh kebencian dan kehausan. Bayangan-bayangan hitam mulai melompat dari satu dahan ke dahan lain, semakin lama semakin mendekat, mempersempit ruang gerak mereka. Citra dan Muhyi berlari kembali ke arah kabin, menyadari bahwa meski kabin itu berhantu, setidaknya ia memiliki dinding yang bisa memisahkan mereka dari predator yang tak terlihat.
+                </p>
+                <p class="mb-4">
+                    Di dalam kabin yang pengap, ego mereka mulai runtuh sepenuhnya. Ketegangan psikologis mencapai titik di mana mereka mulai berhalusinasi. Citra melihat wajah Muhyi sesekali berubah menjadi tengkorak yang membusuk, sementara Muhyi melihat Citra sebagai wanita berkebaya putih yang terus membisikkan kutukan di telinganya.
+                </p>
+                <p class="mb-4">
+                    Hanya melalui sentuhan fisik yang nyata—rasa sakit saat tangan mereka saling menggenggam atau panas saat kulit mereka bersentuhan tanpa jarak—mereka bisa membedakan mana realitas dan mana ilusi jahat hutan tersebut. Di malam yang semakin larut dan mencekam, mereka kembali terjebak dalam pusaran gairah yang penuh keputusasaan di atas lantai kayu. Kali ini, mereka bercinta dengan air mata yang mengalir diam-diam, sebuah ritual yang lebih menyerupai ucapan selamat tinggal daripada penyatuan cinta. Mereka membiarkan tubuh mereka saling berbicara ketika kata-kata hanya menghasilkan kegilaan.
+                </p>
+            </div>
+            
+            <div class="chapter-divider">
+                <span class="text-rose-900/50">❦</span>
+            </div>
+            
+            <!-- Chapter 9 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 9: PENAMPAKAN SANG PENUNGGU</h2>
+                <p class="mb-4">
+                    Malam itu, kabin tidak lagi memberikan ilusi perlindungan. Atap kayu jati itu mulai berderak hebat seolah-olah ada sesuatu yang sangat berat—sesuatu yang masif—sedang berjalan di atasnya dengan langkah-langkah yang penuh amarah. Di ruang tamu, cermin oval yang sudah retak itu tiba-tiba pecah berkeping-keping dengan suara ledakan yang memekakkan telinga, melepaskan kabut hitam yang pekat dan berbau amis ke seluruh ruangan.
+                </p>
+                <p class="mb-4">
+                    Dari balik reruntuhan kaca yang berserakan, sosok itu muncul sepenuhnya. Bukan lagi sekadar bayangan samar di jendela atau pantulan sekilas. Wanita berkebaya putih itu berdiri tegak di sana. Wajahnya hancur di satu sisi, menampakkan tulang pipi dan rahang yang kuning berlumut, sementara mata kirinya yang masih utuh menatap mereka dengan kedalaman kesedihan yang mengerikan.
+                </p>
+                <p class="mb-4">
+                    "Darah... harus kembali ke tanah..." suara itu tidak keluar dari mulut si hantu yang kaku, melainkan bergema langsung di dalam tengkorak Muhyi, menggetarkan jiwanya.
+                </p>
+                <p class="mb-4">
+                    Muhyi bangkit, berdiri kokoh di depan Citra, menghalangi pandangan hantu itu meski lututnya gemetar hebat. "Apa yang kau inginkan dari kami? Ambil aku jika itu yang kau butuhkan untuk memutus perjanjian ini, tapi biarkan Citra pergi!"
+                </p>
+                <p class="mb-4">
+                    Hantu itu mengangkat tangannya yang terdiri dari tulang dan kulit yang mengerut. Seketika, seluruh kabin berguncang hebat layaknya dilanda gempa. Furnitur-furnitur berat terangkat ke udara, melayang seolah gravitasi tidak lagi berlaku. Citra menjerit saat sebuah kursi antik meluncur deras ke arahnya, namun Muhyi dengan cepat menangkap dan membuangnya ke samping, melindungi Citra dengan tubuhnya sendiri.
+                </p>
+                <p class="mb-4">
+                    Penampakan sang penunggu hutan—yang ternyata adalah Larasati, wanita yang dikhianati dan dikorbankan demi kemakmuran keluarga Muhyi—mulai menyerang secara fisik. Ia bukan lagi sekadar penampakan; ia adalah manifestasi dendam murni.
+                </p>
+                <p class="mb-4">
+                    Di tengah kekacauan itu, saat debu dan pecahan kayu beterbangan, Muhyi menyadari sesuatu yang krusial. Kekuatan fisik tidak akan bisa menghentikan entitas ini. Ia harus menyerahkan sesuatu yang jauh lebih berharga daripada nyawa. Namun, saat ia melihat Citra yang meski ketakutan luar biasa tetap memegang tangannya erat, Muhyi menemukan kekuatan yang tidak pernah ia duga. Cinta mereka yang awalnya hampir hancur oleh rutinitas kota, justru mengkristal menjadi sesuatu yang tak terpatahkan di tengah teror ini.
+                </p>
+                <p class="mb-4">
+                    Saat hantu itu melayang mendekat untuk mencengkeram leher Muhyi, Citra maju dengan berani dan memeluk Muhyi dari belakang, menyatukan detak jantung mereka. Cahaya dari liontin batu hitam di saku Muhyi tiba-tiba meledak, mengeluarkan energi putih yang menyilaukan, mementalkan sosok hantu itu ke arah dinding hingga kabin berderit seolah akan runtuh.
+                </p>
+                <p class="mb-4">
+                    "Kita belum kalah, Citra! Kita akan menghadapi kegelapan ini bersama-sama!" teriak Muhyi di tengah badai yang mengamuk, sementara di luar kabin, ribuan pasang mata merah mulai bermunculan dari kegelapan hutan, menunggu siapa yang akan jatuh terlebih dahulu.
+                </p>
+            </div>
+            
+            <div class="chapter-divider">
+                <span class="text-rose-900/50">❦</span>
+            </div>
+            
+            <!-- Chapter 10 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 10: RITUAL DARAH DAN CINTA</h2>
+                <p class="mb-4">
+                    Guncangan di kabin perlahan mereda, namun keheningan yang menyusul justru terasa lebih mengancam. Bau anyir dan tanah basah memenuhi kamar yang kini berantakan. Muhyi masih mendekap Citra di atas ranjang yang miring, sementara di luar, bisikan-bisikan ribuan suara seolah sedang merapal doa dalam bahasa yang sudah punah.
+                </p>
+                <p class="mb-4">
+                    "Kita harus ke rubanah," bisik Muhyi tiba-tiba. matanya tampak redup, seperti orang yang sedang kerasukan memori yang bukan miliknya.
+                </p>
+                <p class="mb-4">
+                    "Apa? Tidak, Muhyi! Di bawah sana gelap, kita akan terjebak!" Citra memprotes, namun Muhyi sudah berdiri, tangannya menggenggam liontin batu hitam itu hingga buku jarinya memutih.
+                </p>
+                <p class="mb-4">
+                    "Kuncinya ada di sana, Citra. Kakekku... dia tidak hanya melakukan perjanjian. Dia mengubur 'jantung' dari kutukan ini di bawah fondasi kabin. Jika kita tidak menghancurkannya, hantu itu akan terus menarik kita masuk ke dalam cermin hingga kita menjadi bagian dari hutan ini selamanya."
+                </p>
+                <p class="mb-4">
+                    Dengan sisa keberanian yang ada, mereka menuruni tangga kayu yang berderit. Setiap langkah terasa seperti masuk ke dalam tenggorokan raksasa. Pintu rubanah yang berat terbuka dengan paksa, menampakkan tangga semen yang menuju ke kegelapan yang pekat.
+                </p>
+                <p class="mb-4">
+                    Di bawah sana, ruangannya luas dan lembap. Di tengah ruangan, terdapat sebuah lingkaran batu yang mengelilingi sebuah pohon kecil yang tumbuh aneh—batangnya berwarna putih pucat seperti tulang manusia, dengan daun-daun yang berwarna merah darah. Inilah "Jantung Warisan".
+                </p>
+                <p class="mb-4">
+                    "Dulu, kakekku mengorbankan wanita itu di sini," suara Muhyi bergetar saat ia mendekati pohon itu. "Dia adalah cinta rahasianya, namun demi kekuasaan dan tanah ini, dia menjadikannya tumbal. Nama wanita itu adalah Larasati. Dia tidak pernah mati sepenuhnya; rohnya terikat pada akar pohon ini."
+                </p>
+                <p class="mb-4">
+                    Tiba-tiba, sosok Larasati muncul dari balik batang pohon pucat itu. Wajahnya tidak lagi hancur; ia tampak cantik namun sangat dingin, dengan air mata darah yang mengalir di pipinya. Ia menatap Muhyi dengan kebencian yang murni.
+                </p>
+                <p class="mb-4">
+                    "Kau... darah dari darahnya," rintih Larasati. "Kau harus menggantikan posisiku."
+                </p>
+                <p class="mb-4">
+                    Akar-akar pohon itu mulai bergerak seperti ular, melilit kaki Muhyi. Citra tidak tinggal diam. Ia mengambil parang tua yang terjatuh dan mencoba memotong akar-akar itu, namun akar tersebut justru semakin kuat melilit.
+                </p>
+                <p class="mb-4">
+                    Di tengah keputusasaan itu, Citra menyadari sesuatu. Larasati tidak menginginkan kematian Muhyi sebagai pembalasan dendam semata; ia menginginkan pengakuan akan cinta yang dikhianati. Citra menjatuhkan parangnya dan melangkah maju, masuk ke dalam lingkaran batu. Ia memeluk Muhyi yang sedang merintih kesakitan, dan dengan tangan lainnya, ia menyentuh batang pohon yang dingin itu.
+                </p>
+                <p class="mb-4">
+                    "Kami mengakuinya!" teriak Citra. "Kami mengakui cintamu yang terbuang, Larasati! Jangan biarkan kegelapan ini menghancurkan cinta yang sedang kami perjuangkan!"
+                </p>
+            </div>
+            
+            <div class="chapter-divider">
+                <span class="text-rose-900/50">❦</span>
+            </div>
+            
+            <!-- Chapter 11 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 11: PENGORBANAN DI POHON TUA</h2>
+                <p class="mb-4">
+                    Pohon itu bergetar hebat. Ruang rubanah dipenuhi oleh cahaya merah yang menyilaukan. Larasati mendekat, wajahnya kini hanya beberapa senti dari wajah Citra. Ia mencari kebohongan di mata Citra, namun yang ia temukan hanyalah ketulusan dan pengorbanan.
+                </p>
+                <p class="mb-4">
+                    Muhyi, yang merasa nyawanya sedang dihisap, mencoba melepaskan diri. "Citra, pergi! Biarkan aku yang tinggal!"
+                </p>
+                <p class="mb-4">
+                    "Tidak!" Citra membalas, suaranya parau namun tegas. "Kita datang bersama, kita pergi bersama!"
+                </p>
+                <p class="mb-4">
+                    Citra mengambil liontin batu hitam dari saku Muhyi. Ia tahu bahwa batu ini adalah penjara bagi jiwa Larasati. Dengan satu gerakan pasti, Citra menghantamkan batu itu ke lantai semen hingga pecah berkeping-keping.
+                </p>
+                <p class="mb-4">
+                    Suara teriakan yang memekakkan telinga bergema di seluruh rubanah. Roh Larasati meledak menjadi ribuan partikel cahaya putih. Akar-akar yang melilit Muhyi seketika melayu dan melepaskannya. Pohon pucat itu mulai layu dan mengering dalam hitungan detik.
+                </p>
+                <p class="mb-4">
+                    Namun, hutan Warisan tidak menyerah begitu saja. Tanpa pengikatnya, energi di dalam hutan itu menjadi tidak stabil. Rubanah mulai runtuh. Tanah bergetar dan langit-langit semen mulai retak.
+                </p>
+                <p class="mb-4">
+                    "Lari, Citra! Cepat!"
+                </p>
+                <p class="mb-4">
+                    Mereka berlari menaiki tangga saat kabin di atas mereka mulai hancur berkeping-keping. Kayu-kayu jati tua itu patah seperti ranting kering. Saat mereka berhasil keluar dari pintu depan, kabin itu ambruk sepenuhnya, tertelan oleh tanah yang menganga.
+                </p>
+                <p class="mb-4">
+                    Di luar, hutan tampak mengamuk. Angin puyuh dahan dan daun mengepung mereka. Dalam kepanikan itu, mereka saling mendekap erat di tengah reruntuhan. Di ambang kematian yang tampak pasti, gairah terakhir muncul—bukan sebagai nafsu, tapi sebagai pernyataan eksistensi. Di tengah badai hutan yang menghancurkan segalanya, mereka saling mencium untuk terakhir kalinya, menyerahkan jiwa mereka pada satu sama lain sebelum kegelapan benar-benar menelan mereka.
+                </p>
+                <p class="mb-4">
+                    Namun, saat mereka memejamkan mata, cahaya matahari pertama mulai menembus kabut tebal.
+                </p>
+            </div>
+            
+            <div class="chapter-divider">
+                <span class="text-rose-900/50">❦</span>
+            </div>
+            
+            <!-- Chapter 12 -->
+            <div class="chapter-section">
+                <h2 class="font-serif text-3xl font-bold text-rose-800 mb-6">BAB 12: FAJAR DI HUTAN WARISAN</h2>
+                <p class="mb-4">
+                    Keheningan yang luar biasa menyusul badai itu. Citra membuka matanya dan menemukan dirinya terbaring di atas tanah yang kini ditumbuhi rumput hijau segar, bukan lagi tanah merah yang busuk. Kabin itu sudah hilang, berganti menjadi tumpukan kayu tua yang tampak damai, seolah-olah beban ribuan tahun telah diangkat darinya.
+                </p>
+                <p class="mb-4">
+                    Di sampingnya, Muhyi terengah-engah, namun ia hidup. Wajahnya tampak lebih muda, beban gelap di matanya telah sirna. Hutan Warisan di sekitar mereka kini tampak seperti hutan biasa—indah, tenang, dan penuh kehidupan. Tidak ada lagi bisikan, tidak ada lagi langkah kaki yang menyeret.
+                </p>
+                <p class="mb-4">
+                    "Sudah berakhir?" tanya Citra pelan, suaranya hampir hilang.
+                </p>
+                <p class="mb-4">
+                    Muhyi menatap ke arah tempat kabin itu dulu berdiri. Di sana, sebuah bunga mawar hutan berwarna putih tumbuh tepat di atas reruntuhan. "Ya. Larasati sudah bebas. Dan begitu juga kita."
+                </p>
+                <p class="mb-4">
+                    Mereka bangkit berdiri, tubuh mereka penuh dengan luka gores dan memar, namun hubungan mereka telah ditempa dalam api yang paling panas. Apa yang tadinya rapuh kini menjadi baja. Gairah yang mereka bagikan di tengah teror telah berubah menjadi cinta yang dewasa dan penuh pengertian.
+                </p>
+                <p class="mb-4">
+                    Mereka berjalan kaki meninggalkan area tersebut. Kali ini, jalan setapak muncul dengan jelas, membimbing mereka kembali ke arah mobil yang terparkir jauh di sana. Tidak ada lagi rasa takut yang menghantui langkah mereka.
+                </p>
+                <p class="mb-4">
+                    Sesampainya di mobil, Muhyi membuka pintu untuk Citra. Sebelum masuk, Citra menoleh ke belakang untuk terakhir kalinya. Hutan Warisan tampak melambai pelan tertiup angin pagi yang hangat. Ia tidak lagi melihat hantu, melainkan keindahan alam yang megah.
+                </p>
+                <p class="mb-4">
+                    Di dalam mobil, selama perjalanan pulang menuju kota, mereka tidak banyak bicara, namun tangan mereka tidak pernah terlepas. Mereka tahu bahwa di Jakarta nanti, tantangan akan tetap ada, namun tidak ada yang bisa mengalahkan mereka setelah mereka berhasil selamat dari "Rimba Sunyi".
+                </p>
+                <p class="mb-4">
+                    Malam itu, di apartemen mereka yang modern, mereka kembali bersatu. Namun kali ini, tidak ada ketakutan, tidak ada cermin yang mengawasi, dan tidak ada bisikan hantu. Hanya ada mereka berdua, merayakan kemenangan cinta mereka di bawah cahaya lampu yang hangat. Gairah yang mereka rasakan malam itu adalah gairah dari dua orang yang baru saja dilahirkan kembali.
+                </p>
+                <p class="mb-4">
+                    Hutan Warisan tetap di sana, namun rahasia kelamnya telah luruh bersama angin fajar, menyisakan legenda tentang sepasang kekasih yang berhasil menjinakkan sunyi dengan api cinta mereka.
+                </p>
+                <p class="mb-8 text-center text-rose-800 font-bold">TAMAT</p>
+            </div>
+        </article>
+        
+        <!-- Navigation -->
+        <nav class="sticky bottom-6 left-1/2 transform -translate-x-1/2 z-20 flex gap-4 bg-slate-900/90 backdrop-blur-sm rounded-full px-6 py-3 border border-rose-900/30">
+            <a href="#reader" class="hover-rose text-rose-800 transition-colors">↑ Kembali ke Atas</a>
+        </nav>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="relative border-t border-rose-900/20 py-8 text-center text-slate-500">
+        <p class="text-sm">© 2026 Luruh Di Rimba Sunyi - Di Mana Cinta Bertahan Melawan Gelap</p>
+        <p class="text-xs mt-2 text-rose-900/50">Diciptakan dengan darah dan tulang</p>
+        <p class="text-xs mt-2 text-rose-900/50">By Alza Dzulhaq</p>
+    </footer>
+    
+    <script>
+        // Font size adjustment
+        function changeFontSize(size) {
+            const content = document.getElementById('story-content');
+            switch(size) {
+                case 'small':
+                    content.classList.remove('text-xl', 'text-2xl');
+                    content.classList.add('text-base');
+                    break;
+                case 'medium':
+                    content.classList.remove('text-base', 'text-2xl');
+                    content.classList.add('text-xl');
+                    break;
+                case 'large':
+                    content.classList.remove('text-base', 'text-xl');
+                    content.classList.add('text-2xl');
+                    break;
+            }
+        }
+        
+        // Smooth scroll behavior
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.chapter-section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
